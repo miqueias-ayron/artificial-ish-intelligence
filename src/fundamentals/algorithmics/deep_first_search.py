@@ -10,7 +10,7 @@ class DeepFirstSearch:
     def deep_first_search(self)-> Node | None:
 
         pilha = deque([self.initial])
-        visiteds = set(self.initial.state.env())
+        visiteds = set([self.initial.state.env()])
 
         while pilha:
             n = pilha.pop()
