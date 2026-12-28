@@ -1,5 +1,5 @@
 from .state import State
-from math import random
+import random
 
 class StochasticMontainAscent:
 
